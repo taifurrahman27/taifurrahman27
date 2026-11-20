@@ -72,12 +72,10 @@ I love turning ideas into real-world projects and continuously improving my prob
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=taifurrahman27&theme=tokyonight"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=taifurrahman27&theme=tokyonight&v=4"
     alt="GitHub Profile Summary"
   />
 </p>
-
-
 
 ---
 
@@ -96,19 +94,25 @@ I love turning ideas into real-world projects and continuously improving my prob
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=taifurrahman27&theme=tokyonight"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=taifurrahman27&theme=tokyonight&v=4"
     alt="Most Used Languages"
   />
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=taifurrahman27&theme=tokyonight"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=taifurrahman27&theme=tokyonight&v=4"
     alt="Repositories Per Language"
   />
 </p>
 
+### 🥧 Top Languages (by code size)
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=taifurrahman27&layout=donut&theme=tokyonight&hide_border=true&langs_count=8&v=1"
+    alt="Top Languages"
+  />
+</p>
 
 ---
-
-
 
 ## 💡 My Development Philosophy
 
